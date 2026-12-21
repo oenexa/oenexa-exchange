@@ -14,3 +14,11 @@ This repository authoritatively owns the **Exchange & Order Matching Domain**:
 - **Price-Time Priority (FIFO)**: High-performance deterministic matching algorithm.
 - **Sub-Millisecond Execution**: In-memory execution loop without blocking I/O or database locks.
 - **Self-Trade Prevention (STP)**: Prevents wash trading and internal crossed books.
+
+## Documentation
+- [Documentation Index](docs/README.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [API Specification](docs/API.md)
+- [Changelog](docs/CHANGELOG.md)
+- [Security](docs/SECURITY.md)
+- [Roadmap](docs/ROADMAP.md)
